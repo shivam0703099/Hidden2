@@ -1,2 +1,0 @@
-[test]
-preload = ["@unbound-app/api/testing/preset"]
