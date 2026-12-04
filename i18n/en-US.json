@@ -1,0 +1,13 @@
+{
+  "SHOW_LOCK_ICON": "Show Lock Icon",
+  "SHOW_LOCK_ICON_SUBTITLE": "Display a lock icon next to hidden channels in the channel list.",
+  "HIDE_UNREAD_BADGES": "Hide Unread Badges",
+  "HIDE_UNREAD_BADGES_SUBTITLE": "Suppress unread indicators and mention counts for hidden channels.",
+  "SHOW_LAST_MESSAGE_DATE": "Show Last Message Date",
+  "SHOW_LAST_MESSAGE_DATE_SUBTITLE": "Display the timestamp of the most recent message sent in a hidden channel.",
+  "HIDDEN_VIEW_TITLE": "This is a hidden channel.",
+  "HIDDEN_VIEW_DESCRIPTION": "You cannot see the contents of this channel. However, you may see info by swiping to the right.",
+  "HIDDEN_VIEW_LAST_MESSAGE": "Last message sent on {date}.",
+  "HIDDEN_VIEW_NO_MESSAGES": "No messages have been sent in this channel yet.",
+  "HIDDEN_VIEW_UNKNOWN_DATE": "(Failed to get date)"
+}

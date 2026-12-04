@@ -1,0 +1,19 @@
+{
+  "name": "show-hidden-channels",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "ubd build",
+    "check": "ubd check",
+    "dev": "ubd dev",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@unbound-app/api": "latest",
+    "@unbound-app/cli": "latest",
+    "oxlint": "latest",
+    "react-native": "*"
+  }
+}
