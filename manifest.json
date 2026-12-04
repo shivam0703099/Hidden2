@@ -1,0 +1,17 @@
+{
+  "id": "eternal.show-hidden-channels",
+  "name": "Show Hidden Channels",
+  "description": "Displays all hidden channels which can't be accessed, this won't allow you to read them.",
+  "version": "2.1.0",
+  "unbound": {
+    "min": "1.0.0"
+  },
+  "icon": "LockIcon",
+  "main": "index.tsx",
+  "authors": [
+    {
+      "name": "eternal",
+      "id": "263689920210534400"
+    }
+  ]
+}
